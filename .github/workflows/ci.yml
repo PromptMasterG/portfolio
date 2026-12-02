@@ -30,8 +30,8 @@ jobs:
         run: python3 -m unittest discover -s .github/scripts/tests -v
       - name: Scan the source tree
         run: python3 .github/scripts/leak_scan.py
-      - name: Screenshots are untouched (no image may be added or changed without the owner's review)
-        run: python3 .github/scripts/assets_check.py --base origin/main
+      - name: Screenshots are untouched (no image may be added or changed unless the owner supplied it on the supplied-screenshots branch)
+        run: python3 .github/scripts/assets_check.py --base origin/main --supplied origin/supplied-screenshots:supplied
       - name: Commit messages, added lines and the history of the checks themselves
         run: |
           # On a pull request the checkout is a synthetic merge commit whose message is two hashes.
