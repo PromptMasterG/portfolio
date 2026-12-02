@@ -36,12 +36,15 @@ assets/ai-studio-tool/deck-publisher.png:
 assets/ai-studio-tool/deck-seo.png:
   name: Studio Deck, the SEO panel
   does: The observatory for the agent server. This panel shows one role's job, what it produces and the words it routes on. Shown as an offline snapshot.
-assets/prompt-master-g/prompt-builder.png:
-  name: Prompt Master G
-  does: A free browser tool that builds structured Veo 3 prompts in three steps, with a live preview and JSON export.
-assets/prompt-master-g/cheat-sheets.png:
-  name: Prompt Master G cheat sheets
-  does: Published guides for AI video creators, on topics such as character consistency and cinematic camera shots.
+assets/prompt-master-g/builder-v3.png:
+  name: Prompt Master G builder
+  does: A free browser tool that writes one shot description as the prompt each AI video and image model prefers, with a live preview for each.
+assets/prompt-master-g/models-v3.png:
+  name: Prompt Master G model profiles
+  does: A comparison of AI video models by clip length, audio, multi-shot and how each wants exclusions phrased. Every model has a dated, sourced profile.
+assets/prompt-master-g/guide-v3.png:
+  name: Prompt Master G guides
+  does: A guide to what changed when Google moved from Veo to Gemini Omni, with the differences that change a prompt.
 assets/samara/room-day.png:
   name: Samara
   does: A local, offline AI journal for Windows, with a character called the Keeper. The home screen is an illustrated room, and the light and season outside follow the real clock.

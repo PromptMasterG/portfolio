@@ -4,7 +4,7 @@ title: For AI content roles
 eyebrow: One page for applications
 description: "A one-page summary for AI content creator and AI video producer roles from Dr Xanqunnes Nursingh, with a fit checklist linked to the evidence."
 dek: "The short version for a content lead: what I produce, how the workflow runs, what I have published, and where each claim can be checked."
-facts: [m2-linkedin, series-reach, series-top3, mcs-library, pmg-sheets, signal-passes]
+facts: [m2-linkedin, series-reach, series-top3, mcs-library, pmg-guides, signal-passes]
 ---
 <div class="prose" markdown="1">
 
@@ -23,7 +23,7 @@ I make AI video with Veo 3 and run a long series. What I bring is the pipeline b
 <div class="evidence-row">
 {% include evidence.html id="series-reach" %}
 {% include evidence.html id="mcs-library" %}
-{% include evidence.html id="pmg-sheets" %}
+{% include evidence.html id="pmg-guides" %}
 </div>
 
 <div class="prose" markdown="1">

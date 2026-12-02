@@ -2,59 +2,62 @@
 layout: case-study
 title: Prompt Master G
 project: prompt-master-g
-description: VEO 3 Prompt Master G is a free, in-browser tool by Dr Xanqunnes Nursingh that turns a shot idea into a structured Veo 3 prompt, with published cheat sheets.
-dek: A free browser tool that turns a shot idea into a structured Veo 3 prompt, and the one place a visitor can try my work today.
-og_image: assets/prompt-master-g/prompt-builder.png
+description: Prompt Master G is a free browser tool by Dr Xanqunnes Nursingh that writes one shot idea as the prompt each AI video and image model prefers.
+dek: A free browser tool that writes one shot idea as the prompt each AI video and image model prefers, and the one place a visitor can try my work today.
+og_image: assets/prompt-master-g/builder-v3.png
 screens:
-  - assets/prompt-master-g/prompt-builder.png
-  - assets/prompt-master-g/cheat-sheets.png
-role: Designer and owner. I built the tool to keep pace producing AI video.
-period: Live. Checked on 1 Nov 2026.
-stack: A web application that runs in the browser, with a blog and short posts beside it.
-scale: [pmg-templates, pmg-sheets]
-key_facts: [pmg-templates, pmg-sheets]
-ledger: [pmg-templates, pmg-sheets]
-facts: [pmg-templates, pmg-sheets]
+  - assets/prompt-master-g/builder-v3.png
+  - assets/prompt-master-g/models-v3.png
+  - assets/prompt-master-g/guide-v3.png
+role: Designer and owner. I rebuilt it in December 2026, after the model line-up changed.
+period: Live. Rebuilt and checked on 2 Dec 2026.
+stack: A static web application that runs in the browser, with model profiles, guides and a change log beside it.
+scale: [pmg-models, pmg-templates, pmg-guides]
+key_facts: [pmg-models, pmg-templates, pmg-guides]
+ledger: [pmg-models, pmg-templates, pmg-guides]
+facts: [pmg-models, pmg-templates, pmg-guides]
 ---
 
 ## The problem
 
-The tool treats a Veo 3 shot prompt as separate parts: who is in the frame and what they do, how the camera moves, how the scene is lit, and what is heard. Writing that structure by hand for every shot is slow, and a structure that changes from shot to shot makes results change too. I built the tool to keep pace producing AI video, and it is free for anyone to use.
+Every AI video and image model wants its prompt written a little differently. One prefers a short statement of intent, one wants labelled shots, one has symbols for music and speech, and one takes parameters at the end of a line. The line-up also changed fast in 2026: Google is moving from Veo to Gemini Omni, and Sora has been discontinued. A prompt written for last year's model can quietly stop working.
+
+The first version of this tool wrote Veo 3 prompts only. I rebuilt it so that one description of a shot can be written for each model, and so that every model fact it relies on carries a source and a date. It is free for anyone to use.
 
 ## What it does
 
-- Turns a shot idea into a structured prompt in three steps, with a live preview and a JSON output panel.
-- Uses character cards that say who does what in the shot.
-- Treats shot type, angle, movement, lighting and music as separate controls, so changing one does not disturb the others.
-- Adds a Commercial Mode with {% include fact.html id="pmg-templates" %} for product work.
-- Exports the result as JSON, and saves and loads prompts as a file.
+- Writes one shot description as a separate prompt for each model: {% include fact.html id="pmg-models" %} in the builder.
+- Applies each model's own rules: the order of the parts, the dialogue format, camera syntax, multi-shot, and how exclusions are phrased.
+- Checks each prompt against that model's published limits, and warns about common mistakes such as too many actions in one clip or more dialogue than the clip can hold.
+- Starts from {% include fact.html id="pmg-templates" %} for video and images, with suggestion chips that explain each term in plain language.
+- Saves and opens shots as a file, opens files saved by the first version, and shares a shot as a link that holds the whole shot.
+- Publishes a profile for each model with a last-checked date, its sources and a list of what could not be verified, beside {% include fact.html id="pmg-guides" %}, a glossary and a dated change log.
 - Runs entirely in the browser, so prompts never leave it.
-- Publishes {% include fact.html id="pmg-sheets" %} beside the builder: cinematic camera shots, sound design, structured prompting, character consistency and dialogue.
-- Carries a blog and short posts that I call bytes.
 
 ## How it works {#how}
 
 ```mermaid
 flowchart TD
-  A[Shot idea] --> B[Character cards]
-  A --> C[Shot controls]
-  B --> D[Structured prompt]
-  C --> D
-  D --> E[Copy or JSON export]
-  D --> F[Save to a file]
+  A[Shot description] --> B[Compiler]
+  C[Model profiles with sources and dates] --> B
+  B --> D[One prompt per model]
+  B --> E[Warnings and limit checks]
+  A --> F[Save, open or share link]
 ```
 
 <p class="figcap">Components and data flow, in plain English. Everything happens in the visitor's browser.</p>
 
-The builder keeps the parts of a prompt apart and joins them only at the end. Character cards and shot controls feed a single structured prompt, which the visitor can copy, export as JSON or save to a file. The prompt stays in the visitor's browser.
+The shot description is plain data. A compiler reads each model's profile, then reorders and rephrases the description to that model's rules and returns the prompt with its warnings. The profiles are data too, each with its sources and a checked date, so a model change is an edit to one profile and a test, not a rewrite.
 
 ## Decisions and trade-offs
 
 **Everything in the browser.** Prompts never leave the browser, so no server holds them and none can leak them. The price is that the tool cannot learn from what visitors write.
 
-**Separate controls instead of one text box.** A single box invites the same inconsistency I built the tool to remove. Separate controls cost more screen space, and they make a prompt's structure visible.
+**One description, many models.** The person decides once and the compiler handles the differences. The price is that it only knows what the model makers have published. It cannot tell how a model will treat a particular idea.
 
-**Cheat sheets published openly.** The guides are free to read without the builder, which makes them useful to people who never use the tool.
+**A source and a date on every fact.** Model facts go stale within weeks, so each profile shows where it came from, how confident I am and when it was checked. The price is upkeep: a model change means editing its profile and the guides that mention it.
+
+**Saying when I do not know.** Where the makers' documentation disagreed or could not be read, the page says so instead of picking a side. The price is pages that look less certain than a competitor's.
 
 **A free tool as a portfolio piece.** It is the only project of mine a stranger can try today, so it carries the weight of proof for anyone who does not take my word.
 
@@ -62,23 +65,28 @@ The builder keeps the parts of a prompt apart and joins them only at the end. Ch
 
 {% include ledger.html ids=page.ledger caption="Prompt Master G evidence ledger" %}
 
-Both figures were checked on the live tool on the date shown. I do not report usage figures here.
+The three figures were counted on the live tool on the date shown. The compiler, the shot file format, the checks and the share links are covered by automated tests. The loader for files saved by the first version is tested against files built from that save format, not against every file a visitor might have.
+
+The prompts follow each maker's published guidance. I have not generated video or images on every model to confirm each one, so the site calls them examples of structure, not promised results. I do not report usage figures here.
 
 ## What went wrong and what I corrected
 
-I have no failure to report for this tool, and I am not going to invent one. The nearest limit sits in the series workflow the tool supports: the production speed-up there is my own measurement with no baseline, so I do not treat it as a benchmark.
+Reviewing screenshots of the finished site before updating this page, I found two slips: a model name that repeated its own version number, and a missing space in an intro line. I fixed both the same day.
+
+The first attempt to publish through my hosting platform also failed a link check, because the not-found page declared an address that does not exist. My own checker had missed it, since it looked at links and not at share-address tags. I corrected the page.
 
 ## Skills this demonstrates
 
-- Public communication, through cheat sheets and a free tool for AI video creators.
-- Prompt engineering for video, with structure that separates who, what, camera, light and sound.
+- Public communication, through sourced guides and a free tool for AI video and image creators.
+- Prompt engineering across video and image models, with each model's rules written down and tested.
+- Research with honest limits: a source and a date for each fact, and a list of what could not be verified.
 - Product thinking, with a privacy design in which prompts never leave the browser.
 - Delivery of a live tool that a stranger can open and judge.
 
 ## What I would do next
 
+- Run real generations on each model, so the example prompts can be marked as tested.
 - Find a way to learn how the tool is used without breaking the promise that prompts stay in the browser.
-- Tie each cheat sheet to a worked example.
 
 ## Access {#access}
 
