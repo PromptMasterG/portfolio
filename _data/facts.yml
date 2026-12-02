@@ -332,22 +332,31 @@ signal-lines:
   basis: Line count.
 
 # ---------------------------------------------------------------- Prompt Master G
+pmg-models:
+  label: Models the builder writes prompts for
+  value: "10 video models and 8 image models"
+  short: "18 models"
+  as_of: 2026-12-02
+  claim: C81
+  status: S
+  basis: Counted in the live builder.
+
 pmg-templates:
-  label: Product-shot templates in Commercial Mode
-  value: "four product-shot templates"
-  as_of: 2026-11-01
+  label: Starter templates in the builder
+  value: "14 starter templates"
+  as_of: 2026-12-02
   claim: C60
   status: S
-  basis: Checked on the live tool.
+  basis: Counted in the live builder.
 
-pmg-sheets:
-  label: Published cheat sheets
-  value: "five cheat sheets"
-  short: "Five cheat sheets"
-  as_of: 2026-11-01
+pmg-guides:
+  label: Published guides
+  value: "eight guides"
+  short: "Eight guides"
+  as_of: 2026-12-02
   claim: C61
   status: S
-  basis: Checked on the live tool.
+  basis: Counted on the live site.
 
 # ---------------------------------------------------------------- The Mafia Cats
 series-reach:

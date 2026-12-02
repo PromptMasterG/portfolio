@@ -4,7 +4,7 @@ title: Content
 eyebrow: AI video and the work behind it
 description: "The AI video work of Dr Xanqunnes Nursingh: how a serialised AI comedy is made, the output and the production stack, and earlier work."
 dek: A serialised AI comedy made with Veo 3, with the output, the production stack and the numbers in one place.
-facts: [m2-articles, m2-carousels, m2-longform, m2-visitors, m2-likes, m2-profile-views, series-seasons, series-reach, series-subs, series-ceiling, series-top3, video-views-1, video-views-2, video-views-3, best-format, persona-views, m2-videos, m2-linkedin, m2-impressions, m2-tiktok, m2-youtube, pmg-sheets]
+facts: [m2-articles, m2-carousels, m2-longform, m2-visitors, m2-likes, m2-profile-views, series-seasons, series-reach, series-subs, series-ceiling, series-top3, video-views-1, video-views-2, video-views-3, best-format, persona-views, m2-videos, m2-linkedin, m2-impressions, m2-tiktok, m2-youtube, pmg-guides]
 ---
 <div class="evidence-row">
 {% include evidence.html id="series-reach" %}
@@ -54,8 +54,8 @@ The platform changes below are creator-reported, from 2024, and no base figures 
 {% assign m2_rows = "m2-linkedin,m2-impressions,m2-visitors,m2-tiktok,m2-likes,m2-profile-views,m2-youtube" | split: "," %}
 {% include ledger.html ids=m2_rows caption="Platform changes at M2 Biosciences, creator-reported" %}
 
-## Public tool and cheat sheets
+## Public tool and guides
 
-I built [Prompt Master G]({{ '/work/prompt-master-g/' | relative_url }}), a free tool for structured Veo 3 prompts, and published {% include fact.html id="pmg-sheets" %} beside it. The tool is live at [veopromptai.netlify.app](https://veopromptai.netlify.app){:rel="noopener noreferrer"}.
+I built [Prompt Master G]({{ '/work/prompt-master-g/' | relative_url }}), a free tool that writes one shot description as the prompt each AI video and image model prefers, and published {% include fact.html id="pmg-guides" %} beside it. The tool is live at [veopromptai.netlify.app](https://veopromptai.netlify.app){:rel="noopener noreferrer"}.
 
 </div>

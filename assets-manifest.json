@@ -8,20 +8,28 @@
     "caption": "Studio Deck: the orchestrator and its ten specialists, with session cost, token count and a monthly spend ceiling in view."
   },
   {
-    "file": "assets/prompt-master-g/prompt-builder.png",
+    "file": "assets/prompt-master-g/builder-v3.png",
     "project": "prompt-master-g",
     "width": 1280,
     "height": 800,
-    "alt": "VEO 3 Prompt Master G web app: a three-step builder with a live prompt preview and a JSON output panel.",
-    "caption": "The public tool: build a structured Veo 3 shot in three steps and export it as JSON."
+    "alt": "Prompt Master G builder: a form describing a hospital cafeteria scene on the left, and on the right a live preview with the prompt written for Gemini Omni, with tabs for Kling and Seedance.",
+    "caption": "The public tool: describe a shot once and see the prompt each model prefers."
   },
   {
-    "file": "assets/prompt-master-g/cheat-sheets.png",
+    "file": "assets/prompt-master-g/models-v3.png",
     "project": "prompt-master-g",
     "width": 1280,
     "height": 800,
-    "alt": "Prompt Cheat Sheets page listing five guides: robotic dialogue, character consistency, structured prompting, cinematic camera shots and sound design.",
-    "caption": "Five published cheat sheets for AI video creators."
+    "alt": "Prompt Master G model comparison table listing video models with status, clip length, audio, multi-shot support and how each wants exclusions phrased.",
+    "caption": "Every model has a dated, sourced profile."
+  },
+  {
+    "file": "assets/prompt-master-g/guide-v3.png",
+    "project": "prompt-master-g",
+    "width": 1280,
+    "height": 800,
+    "alt": "Prompt Master G guide comparing Veo 3.1 and Gemini Omni 1.2 Flash in a table covering shots, length, aspect ratio, resolution, exclusions, references, editing and language.",
+    "caption": "A guide to what changed when Google moved from Veo to Gemini Omni."
   },
   {
     "file": "assets/samara/room-day.png",

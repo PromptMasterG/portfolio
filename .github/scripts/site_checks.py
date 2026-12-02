@@ -12,6 +12,7 @@ import argparse
 import json
 import re
 import sys
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -82,7 +83,7 @@ def check_source(root: Path) -> list[str]:
             errors.append(f"fact {fid}: status must be S or Q")
         if f.get("status") == "Q" and not f.get("qualifier"):
             errors.append(f"fact {fid}: a qualified claim needs its qualifier")
-        if f.get("as_of") and str(f["as_of"]) > "2026-11-01":
+        if f.get("as_of") and str(f["as_of"]) > datetime.now(timezone.utc).date().isoformat():
             errors.append(f"fact {fid}: as_of is in the future")
         for sid in f.get("sum_of", []):
             if sid not in facts:

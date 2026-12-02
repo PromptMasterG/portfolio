@@ -52,10 +52,10 @@
   url: /work/prompt-master-g/
   status: Live, free to use
   area: Public tool
-  what: A free browser tool that turns a shot idea into a structured Veo 3 prompt. Nothing leaves the browser.
-  proof_fact: pmg-sheets
-  proof_text: published beside the builder, and the one place a visitor can try my work today
-  image: assets/prompt-master-g/prompt-builder.png
+  what: A free browser tool that writes one shot description as the prompt each AI video and image model prefers. Nothing leaves the browser.
+  proof_fact: pmg-models
+  proof_text: in the builder, each with a dated, sourced profile, and the one place a visitor can try my work today
+  image: assets/prompt-master-g/builder-v3.png
   rank_e: 4
   rank_c: 2
   featured: true

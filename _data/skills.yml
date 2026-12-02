@@ -112,8 +112,8 @@
 
 - id: public-communication
   requirement: Public communication
-  proof: Cheat sheets and a free tool for AI video creators, published for anyone to use.
+  proof: Sourced guides and a free tool for AI video and image creators, published for anyone to use.
   roles: [creator]
-  facts: [pmg-sheets]
+  facts: [pmg-guides]
   links:
     - {title: Prompt Master G, url: /work/prompt-master-g/}
